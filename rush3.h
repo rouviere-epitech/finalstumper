@@ -2,11 +2,16 @@
 ** EPITECH PROJECT, 2025
 ** G-CPE-100-MPL-1-1-cpoolday09-16
 ** File description:
-** my.h
+** rush3.h
 */
 #ifndef MY_RUSH3
     #define MY_RUSH3
-typedef struct dim{int x; int y} dim_t;
+typedef struct dim
+{
+    int x;
+    int y;
+}dim_t;
+
 void my_putchar(char c);
 int my_putstr(char *str);
 int my_put_nbr(int nb);
