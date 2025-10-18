@@ -13,4 +13,3 @@ void print_dim(int x, int y)
     my_put_nbr(y);
     return;
 }
-
