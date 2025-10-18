@@ -11,4 +11,5 @@ void my_putchar(char c);
 int my_putstr(char *str);
 int my_put_nbr(int nb);
 int my_strlen(char const *str);
+int par(char *str);
 #endif
