@@ -2,7 +2,7 @@
 ## EPITECH PROJECT, 2025
 ## makefile
 ## File description:
-## makefile
+## makefile rush
 ##
 
 SRC =   my_putchar.c \
