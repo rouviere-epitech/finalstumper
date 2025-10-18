@@ -55,3 +55,4 @@ re: fclean all
 
 tests_run: re clean
 	gcc -o unit_tests $(SRC2) $(SRC_TESTS) $(TFLAGS)
+	./unit_tests
