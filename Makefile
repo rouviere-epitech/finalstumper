@@ -5,24 +5,24 @@
 ## makefile
 ##
 
-SRC     =   my_putchar.c \
-            my_put_str.c \
-            my_putnbr.c \
-            my_strlen.c
+SRC =   my_putchar.c \
+	my_put_str.c \
+	my_putnbr.c \
+	my_strlen.c
 
-OBJ     =   $(SRC:.c=.o)
+OBJ = $(SRC:.c=.o)
 
-NAME    =   rush3
+NAME = rush3
 
 all: $(NAME)
 
 $(NAME): $(OBJ)
-    epiclang -o $(NAME) $(OBJ)
+	clang -o $(NAME) $(OBJ)
 
 clean: $(OBJ)
-    rm -f $(OBJ)
+	rm -f $(OBJ)
 
 fclean: clean
-    rm -f $(NAME)
+	rm -f $(NAME)
 
 re: fclean all
