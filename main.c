@@ -20,6 +20,6 @@ int main(void)
     buff[offset] = '\0';
     if (len < 0)
         return 84;
-    par(buff);
+    rush3(buff);
     return 0;
 }
