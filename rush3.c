@@ -15,7 +15,7 @@ int rush3(char *str)
     dim = get_dim(str);
     if (dim.x <= 0 || dim.y <= 0) {
         my_putstr("none\n");
-        return 0;
+        return 84;
     }
     if (dim.x == 1 || dim.y == 1) {
         if (str[0] != 'o' && str[0] != '*' && str[0] != '/') {
