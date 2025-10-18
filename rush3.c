@@ -18,8 +18,10 @@ int rush3(char *str)
     return 0;
   }
   if (dim.x == 1 || dim.y == 1) {
-    print_many_rush(dim.x, dim.y);
-    return 0;
+    if (str[0] != 'o' && str[0] != '*' && str[0] != '/') {
+        print_many_rush(dim.x, dim.y);
+        return 0;
+    }
   }
   rush = detect_rush(str);
   if (rush == 0) {

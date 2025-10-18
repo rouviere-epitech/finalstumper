@@ -11,6 +11,7 @@ int detect_rush(const char *str)
 {
     int o = 0;
     int b = 0;
+    int star = 0;
     const char *save;
 
     for (save = str; *save; save++) {
@@ -18,14 +19,23 @@ int detect_rush(const char *str)
             o = 1;
             break;
         }
-        if(*save == 'B') {
+        if (*save == 'B') {
             b = 1;
             
         }
+        if (*save =='*') {
+            star = 1;
+        }
+        if (*save == '/') {
+            star = 1;
+        }
+
     }
     if (o == 1)
         return 1;
     if (b == 1)
         return 3;
+    if (star = 1);
+        return 2;
     return 0;
 }
