@@ -7,7 +7,7 @@
 #ifndef MY_RUSH3
     #define MY_RUSH3
 void my_putchar(char c);
-int my_put_str(char *str);
-int my_putnbr(int nb);
+int my_putstr(char *str);
+int my_put_nbr(int nb);
 int my_strlen(char const *str);
 #endif
