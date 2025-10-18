@@ -10,7 +10,13 @@ SRC =   my_putchar.c \
 	my_put_nbr.c \
 	my_strlen.c \
 	main.c \
-	par.c
+	print_dim.c \
+	print_many_rush.c \
+	get_dim.c \
+	detect_rush.c \
+	end_line.c \
+	print_rush_num.c \
+	rush3.c
 
 OBJ = $(SRC:.c=.o)
 
