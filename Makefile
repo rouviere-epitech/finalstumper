@@ -5,6 +5,7 @@
 ## makefile rush
 ##
 
+
 SRC =   my_putchar.c \
 	my_putstr.c \
 	my_put_nbr.c \
@@ -17,6 +18,21 @@ SRC =   my_putchar.c \
 	end_line.c \
 	print_rush_num.c \
 	rush3.c
+
+
+SRC2 =  my_putchar.c \
+	my_putstr.c \
+	my_put_nbr.c \
+	my_strlen.c \
+	main.c \
+	print_dim.c \
+	print_many_rush.c \
+	get_dim.c \
+	detect_rush.c \
+	end_line.c \
+	print_rush_num.c
+
+SRC_TESTS = tests/test_rush3.c
 
 OBJ = $(SRC:.c=.o)
 
@@ -36,4 +52,5 @@ fclean: clean
 re: fclean all
 
 auto: re clean
-	gcc -o unit_tests rush3.c tests/test_rush3.c -lcriterion my_putstr.c get_dim.c print_many_rush.c detect_rush.c print_rush_num.c my_putchar.c end_line.c print_dim.c my_put_nbr.c --coverage && ./unit_tests
+	gcc -o unit_tests rush3.c $(SRC2) tests/test_rush3.c -lcriterion --coverage
+    	./unit_tests

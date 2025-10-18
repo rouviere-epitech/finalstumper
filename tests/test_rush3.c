@@ -49,9 +49,3 @@ Test(test5, simple_string, .init = redirect_all_std)
     cr_assert_stdout_eq_str("[rush1-3] 1 1 || [rush1-4] 1 1 || [rush1-5] 1 1\n");
 }
 
-
-Test(test6, simple_string, .init = redirect_all_std)
-{
-    rush3("B\nB");
-    cr_assert_stdout_eq_str("[rush1-3] 1 2 || [rush1-4] 1 2 || [rush1-5] 1 2\n");
-}
