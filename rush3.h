@@ -6,6 +6,7 @@
 */
 #ifndef MY_RUSH3
     #define MY_RUSH3
+    #define BUFF_SIZE 50000
 typedef struct dim
 {
     int x;
@@ -13,7 +14,7 @@ typedef struct dim
 }dim_t;
 
 void my_putchar(char c);
-int my_putstr(char *str);
+int my_putstr(char const *str);
 int my_put_nbr(int nb);
 int my_strlen(char const *str);
 int par(char *str);
