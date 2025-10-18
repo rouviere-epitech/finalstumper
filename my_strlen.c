@@ -4,7 +4,7 @@
 ** File description:
 ** count number of charact in a string
 */
-#include "my.h"
+#include "rush3.h"
 
 int my_strlen(char const *str)
 {

@@ -4,7 +4,7 @@
 ** File description:
 ** put char
 */
-#include "my.h"
+#include "rush3.h"
 #include <unistd.h>
 
 void my_putchar(char c)

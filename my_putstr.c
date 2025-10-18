@@ -4,7 +4,7 @@
 ** File description:
 ** function that displays, one by one the characters of a string
 */
-#include "my.h"
+#include "rush3.h"
 
 int my_putstr(char const *str)
 {

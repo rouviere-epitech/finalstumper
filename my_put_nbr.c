@@ -4,7 +4,7 @@
 ** File description:
 ** put nbr given param
 */
-#include "my.h"
+#include "rush3.h"
 
 int my_put_nbr(int nb)
 {
