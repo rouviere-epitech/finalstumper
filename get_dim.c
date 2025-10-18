@@ -23,6 +23,6 @@ dim_t get_dim(const char *str)
         end_line(&d, &i);
     }
     if (i > 0)
-      end_line(&d, &i);
+        end_line(&d, &i);
     return d;
 }
