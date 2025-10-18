@@ -1,6 +1,6 @@
 /*
 ** EPITECH PROJECT, 2025
-** G-CPE-100-MPL-1-1-cpoolday09-16
+** Final Stumper
 ** File description:
 ** rush3.h
 */
@@ -17,5 +17,11 @@ void my_putchar(char c);
 int my_putstr(char const *str);
 int my_put_nbr(int nb);
 int my_strlen(char const *str);
-int par(char *str);
+int rush3(char *str);
+void print_dim(int x, int y);
+void print_rush_num(int rush, int x, int y);
+void print_many_rush(int x, int y);
+void end_line(dim_t *d, int *i);
+dim_t get_dim(const char *str);
+int detect_rush(const char *str);
 #endif
